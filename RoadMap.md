@@ -1,0 +1,64 @@
+Below is our general roadmap:
+
+## Last updated October 1, 2017:
+
+## Upcoming Feature overview for 0.0.1-M2 (WIP):
+- [ ] Common session token crypto schemes and tests
+- [ ] Http4s authentication and tests
+
+## Feature overview for 0.0.1-M1:
+General:
+- [x] Sensible defaults.
+
+JCA:
+- [x] MessageDigests
+- [x] MessageDigests Testing
+- [x] Symmetric ciphers (Missing PBE, blowfish and ARCFOUR)
+- [x] Symmetric Cipher tests
+- [x] KeyGenerators for ciphers and macs
+- [x] KeyGenerator for mac
+- [x] KeySpec
+- [x] Mac
+- [x] Mac tests
+- [x] Signatures (Relies on bouncy castle)
+- [x] Signature Tests
+
+Password Hashing:
+- [x] BCrypt (jBCrypt)
+- [x] SCrypt (wg/scrypt)
+- [x] Password hasher tests
+
+Server-side app goodies
+- [x] JWS/JWT implementation (WIP)
+- [x] JWT testing(Mac)
+- [x] JWT testing(Signatures)
+
+## Nice to haves(future, with no immediate plans to tackle):
+
+JCA
+- [ ] Asymmetric Ciphers (WIP by robert)
+- [ ] Asymmetric Cipher tests
+- [ ] AlgorithmParameters nailed down for every possible asymm algorithm, where useful
+- [ ] SSL related stuff (backburner, low uses cases). The only people that ever need this are using it for server frameworks.
+
+Sphlib
+- [ ] [Integrate sphlib hashing](http://www.saphir2.com/sphlib/)
+
+Password hashing:
+- [ ] PBKDF2 (wg)
+- [ ] Pure Scala BCrypt
+- [ ] Pure Scala SCrypt
+
+Server-side:
+- [ ] Akka-http authentication 
+- [ ] Play-http authentication (Optional, play already has silhouette)
+
+
+BouncyCastle:
+- [ ] AlgorithmParameter and generators
+- [ ] SSL related stuff (backburner, low uses cases)
+
+
+### Other things on the list:
+- Articles and education. There are so many different use cases: File integrity management, Token encryption, passwords (everyone and their mom is still on bcrypt and it's 2017 if anything we improve in our community it's getting rid of this).. so on and so forth. Tutorials on some of this stuff would be nice.
+- Implementing some of these in pure scala, particularly the passwordhashers.
