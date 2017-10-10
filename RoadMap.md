@@ -3,8 +3,7 @@ Below is our general roadmap:
 ## Last updated October 1, 2017:
 
 ## Upcoming Feature overview for 0.0.1-M2 (WIP):
-- [ ] Common session token crypto schemes and tests
-- [ ] Http4s authentication and tests
+- [X] Http4s Authentication and tests. This includes JWT(stateless and with backing store), signed cookie, encrypted cookie (Stateless and with backing store)
 
 ## Feature overview for 0.0.1-M1:
 General:
