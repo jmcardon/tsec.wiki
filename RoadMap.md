@@ -1,9 +1,18 @@
 Below is our general roadmap:
 
-## Last updated October 1, 2017:
+## Last updated October 19, 2017:
 
-## Upcoming Feature overview for 0.0.1-M2 (WIP):
-- [X] Http4s Authentication and tests. This includes JWT(stateless and with backing store), signed cookie, encrypted cookie (Stateless and with backing store)
+## Upcoming Feature overview for 0.0.1-M4:
+- [ ] Asymmetric Ciphers
+
+## Upcoming Feature overview for 0.0.1-M3:
+- [ ] OAuth2-based authentication
+- [ ] Credentials-based authentication
+- [ ] Improved Documentation
+- [ ] Rate limiting (tentative)
+
+## Feature overview for 0.0.1-M2:
+- [X] Http4s Authentication, Authorization and tests. This includes JWT(stateless and with backing store), signed cookie, encrypted cookie (Stateless and with backing store)
 
 ## Feature overview for 0.0.1-M1:
 General:
