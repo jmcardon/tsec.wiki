@@ -10,6 +10,7 @@ Below is our general roadmap:
 - [ ] Credentials-based authentication
 - [ ] Improved Documentation
 - [ ] Rate limiting (tentative)
+- [ ] File hashing helpers
 
 ## Feature overview for 0.0.1-M2:
 - [X] Http4s Authentication, Authorization and tests. This includes JWT(stateless and with backing store), signed cookie, encrypted cookie (Stateless and with backing store)
