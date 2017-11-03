@@ -2,15 +2,18 @@ Below is our general roadmap:
 
 ## Last updated October 19, 2017:
 
-## Upcoming Feature overview for 0.0.1-M4:
+## Upcoming Feature overview for 0.0.1-M5:
 - [ ] Asymmetric Ciphers
 
-## Upcoming Feature overview for 0.0.1-M3:
+## Upcoming Feature overview for 0.0.1-M4:
 - [ ] OAuth2-based authentication
 - [ ] Credentials-based authentication
 - [ ] Improved Documentation
 - [ ] Rate limiting (tentative)
 - [ ] File hashing helpers
+
+## Feature overview for 0.0.1-M3:
+- [X] Updated version to Cats RC1, circe 0.9.0-M2 and Http4s 0.18-M5.
 
 ## Feature overview for 0.0.1-M2:
 - [X] Http4s Authentication, Authorization and tests. This includes JWT(stateless and with backing store), signed cookie, encrypted cookie (Stateless and with backing store)
