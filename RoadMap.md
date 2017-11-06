@@ -8,11 +8,11 @@ Below is our general roadmap:
 - [ ] Rate limiting
 
 ## Upcoming Feature overview for 0.0.1-M4:
-- [ ] Credentials-based authentication
-- [ ] CSRF
-- [ ] Improved Documentation
-- [ ] Bearer Token Authenticator
-- [ ] SecureRandomId generation
+- [X] Credentials-based authentication
+- [X] CSRF
+- [X] Improved Documentation
+- [X] Bearer Token Authenticator
+- [X] SecureRandomId generation
 
 ~~File hashing helpers~~ Covered by fs2 already.
 
