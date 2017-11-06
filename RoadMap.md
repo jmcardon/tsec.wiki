@@ -60,13 +60,7 @@ JCA
 Sphlib
 - [ ] [Integrate sphlib hashing](http://www.saphir2.com/sphlib/)
 
-Server-side:
-- [ ] Akka-http authentication 
-- [ ] Play-http authentication (Optional, play already has silhouette)
-
-
 BouncyCastle:
-- [ ] AlgorithmParameter and generators
 - [ ] SSL related stuff (backburner, low uses cases)
 
 
@@ -78,7 +72,10 @@ BouncyCastle:
 
 *Reason*: Don't need to reinvent the wheel, what we have is good enough
 
-
+### Looking for contributors:
+Server-side:
+- [ ] Akka-http authentication 
+- [ ] Play-http authentication (Optional, play already has silhouette)
 
 ### Other things on the list:
 - Articles and education. There are so many different use cases: File integrity management, Token encryption, passwords (everyone and their mom is still on bcrypt and it's 2017 if anything we improve in our community it's getting rid of this).. so on and so forth. Tutorials on some of this stuff would be nice.
