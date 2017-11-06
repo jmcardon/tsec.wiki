@@ -60,11 +60,6 @@ JCA
 Sphlib
 - [ ] [Integrate sphlib hashing](http://www.saphir2.com/sphlib/)
 
-Password hashing:
-- [ ] PBKDF2 (wg)
-- [ ] Pure Scala BCrypt
-- [ ] Pure Scala SCrypt
-
 Server-side:
 - [ ] Akka-http authentication 
 - [ ] Play-http authentication (Optional, play already has silhouette)
@@ -73,6 +68,16 @@ Server-side:
 BouncyCastle:
 - [ ] AlgorithmParameter and generators
 - [ ] SSL related stuff (backburner, low uses cases)
+
+
+### Will probably no longer tackle
+#### Password hashing:
+* PBKDF2 (wg)
+* Pure Scala BCrypt
+* Pure Scala SCrypt
+
+*Reason*: Don't need to reinvent the wheel, what we have is good enough
+
 
 
 ### Other things on the list:
