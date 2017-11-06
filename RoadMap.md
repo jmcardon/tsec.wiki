@@ -72,7 +72,7 @@ BouncyCastle:
 
 *Reason*: Don't need to reinvent the wheel, what we have is good enough
 
-### Looking for contributors:
+## Looking for contributors:
 Server-side:
 - [ ] Akka-http authentication 
 - [ ] Play-http authentication (Optional, play already has silhouette)
