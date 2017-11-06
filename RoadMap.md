@@ -12,6 +12,8 @@ Below is our general roadmap:
 - [ ] CSRF
 - [ ] Improved Documentation
 - [ ] Rate limiting (tentative)
+- [ ] Bearer Token Authenticator
+- [ ] SecureRandomId generation
 
 ~~File hashing helpers~~ Covered by fs2 already.
 
