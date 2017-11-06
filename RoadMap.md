@@ -4,13 +4,16 @@ Below is our general roadmap:
 
 ## Upcoming Feature overview for 0.0.1-M5:
 - [ ] Asymmetric Ciphers
+- [ ] OAuth2-based authentication
+
 
 ## Upcoming Feature overview for 0.0.1-M4:
-- [ ] OAuth2-based authentication
 - [ ] Credentials-based authentication
+- [ ] CSRF
 - [ ] Improved Documentation
 - [ ] Rate limiting (tentative)
-- [ ] File hashing helpers
+
+~~File hashing helpers~~ Covered by fs2 already.
 
 ## Feature overview for 0.0.1-M3:
 - [X] Updated version to Cats RC1, circe 0.9.0-M2 and Http4s 0.18-M5.
