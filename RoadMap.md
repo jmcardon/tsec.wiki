@@ -1,17 +1,16 @@
 Below is our general roadmap:
 
-## Last updated October 19, 2017:
+## Last updated Nov 5, 2017:
 
 ## Upcoming Feature overview for 0.0.1-M5:
 - [ ] Asymmetric Ciphers
 - [ ] OAuth2-based authentication
-
+- [ ] Rate limiting
 
 ## Upcoming Feature overview for 0.0.1-M4:
 - [ ] Credentials-based authentication
 - [ ] CSRF
 - [ ] Improved Documentation
-- [ ] Rate limiting (tentative)
 - [ ] Bearer Token Authenticator
 - [ ] SecureRandomId generation
 
