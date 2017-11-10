@@ -2,10 +2,18 @@ Below is our general roadmap:
 
 ## Last updated Nov 5, 2017:
 
-## Upcoming Feature overview for 0.0.1-M5:
+## Upcoming Feature overview for 0.0.1-M6:
 - [ ] Asymmetric Ciphers
 - [ ] OAuth2-based authentication
-- [ ] Rate limiting
+~~Rate limiting~~ Fabio's upperbound will do.
+
+## Upcoming Feature overview for 0.0.1-M5:
+- [ ] Authenticator moved to AuthenticatorService
+- [ ] General Authenticator interface
+- [ ] expiration duration changed to expiry.
+- [ ] CSRF BugFixes
+- [ ] JWTMac Fix Base64URL to conform to RFC7515
+- [ ] Compose authenticator endpoints.
 
 ## Upcoming Feature overview for 0.0.1-M4:
 - [X] Credentials-based authentication
