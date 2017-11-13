@@ -8,12 +8,12 @@ Below is our general roadmap:
 ~~Rate limiting~~ Fabio's upperbound will do.
 
 ## Upcoming Feature overview for 0.0.1-M5:
-- [ ] Authenticator moved to AuthenticatorService
-- [ ] General Authenticator interface
-- [ ] expiration duration changed to expiry.
-- [ ] CSRF BugFixes
-- [ ] JWTMac Fix Base64URL to conform to RFC7515
-- [ ] Compose authenticator endpoints.
+- [X] Authenticator moved to AuthenticatorService
+- [X] General Authenticator interface
+- [X] expiration duration changed to expiry.
+- [X] CSRF BugFixes
+- [X] JWTMac Fix Base64URL to conform to RFC7515
+- [X] Compose authenticator endpoints.
 
 ## Upcoming Feature overview for 0.0.1-M4:
 - [X] Credentials-based authentication
