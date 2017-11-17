@@ -1,10 +1,12 @@
 Below is our general roadmap:
 
-## Last updated Nov 5, 2017:
+## Last updated Nov 16, 2017:
 
 ## Upcoming Feature overview for 0.0.1-M6:
+- [ ] Improving tsec-http4s api.
+- [ ] TSec-libsodium
 - [ ] Asymmetric Ciphers
-- [ ] OAuth2-based authentication
+~~- [ ] OAuth2-based authentication~~ This will be part of http4s.
 ~~Rate limiting~~ Fabio's upperbound will do.
 
 ## Upcoming Feature overview for 0.0.1-M5:
