@@ -1,11 +1,17 @@
 Below is our general roadmap:
 
-## Last updated Nov 16, 2017:
+## Last updated Nov 19, 2017:
 
-## Upcoming Feature overview for 0.0.1-M6:
+## Upcoming Feature Overview (this may change with slightly smaller releases to accommodate milestones  in http4s, cats and related projects)
 - [ ] Improving tsec-http4s api.
 - [ ] TSec-libsodium
 - [ ] Asymmetric Ciphers
+
+## Upcoming Feature overview for 0.0.1-M6:
+- [`cats.evidence.Is` instances available publicly in companion object](https://github.com/jmcardon/tsec/issues/47)
+- [Fix arbitrary effect in JWTMacM](https://github.com/jmcardon/tsec/issues/47)
+- (Tentative) `tsec-libsodium`. If not, in next milestone.
+
 ~~- [ ] OAuth2-based authentication~~ This will be part of http4s.
 ~~Rate limiting~~ Fabio's upperbound will do.
 
