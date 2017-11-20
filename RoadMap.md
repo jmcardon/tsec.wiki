@@ -12,8 +12,9 @@ Below is our general roadmap:
 - [Fix arbitrary effect in JWTMacM](https://github.com/jmcardon/tsec/issues/47)
 - (Tentative) `tsec-libsodium`. If not, in next milestone.
 
-~~- [ ] OAuth2-based authentication~~ This will be part of http4s.
-~~Rate limiting~~ Fabio's upperbound will do.
+Revised:
+- ~~- [ ] OAuth2-based authentication~~ This will be part of http4s (will PR myself)
+- ~~Rate limiting~~ [Fabio's upperbound](https://github.com/SystemFw/upperbound) will focus on this.
 
 ## Upcoming Feature overview for 0.0.1-M5:
 - [X] Authenticator moved to AuthenticatorService
