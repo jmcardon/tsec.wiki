@@ -2,7 +2,7 @@ Below is our general roadmap:
 
 ## Last updated Nov 19, 2017:
 
-## Upcoming Feature Overview (this may change with slightly smaller releases to accommodate milestones  in http4s, cats and related projects)
+## Upcoming Feature Overview (this may change with slightly smaller releases to accommodate milestones  in http4s, cats and related projects which tsec depends on)
 - [ ] Improving tsec-http4s api.
 - [ ] TSec-libsodium
 - [ ] Asymmetric Ciphers
