@@ -1,3 +1,17 @@
+# 0.0.1-M7:
+
+## API breaking changes:
+
+* Some methods for `AuthenticatorService` move from `OptionT` to `F[A]`. 
+* Changed type param order in TSecAuthService for partial unification #90 [@jarreds](https://github.com/jarreds)
+* Added error handler for authed service (doesn't break existing code, but it does break binary)
+
+## New goodies and bugfixes in 0.0.1-M7!!!
+* `TSecAuthService` now composes with `<+>`!
+* You can now add specific authorization to specific `TSecAuthedService`s, using `withAuthorization`
+* HMAC signing can now take arbitrary length keys (Thank you to [@fiadliel](https://github.com/fiadliel) for bringing this to light) as per the spec. (bugfix)
+* Fixed rolling window authentication.
+
 # 0.0.1-M6:
 
 ## API breaking changes:
